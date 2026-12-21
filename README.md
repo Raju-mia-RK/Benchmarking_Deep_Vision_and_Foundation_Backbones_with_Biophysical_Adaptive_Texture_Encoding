@@ -1,0 +1,2 @@
+# Benchmarking_Deep_Vision_and_Foundation_Backbones_with_Biophysical_Adaptive_Texture_Encoding
+Benchmarking Deep Vision and Foundation Backbones with Biophysical Adaptive Texture Encoding for Brain Tumor Classification.
