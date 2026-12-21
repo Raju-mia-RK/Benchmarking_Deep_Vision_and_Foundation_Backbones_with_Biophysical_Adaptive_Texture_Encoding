@@ -240,19 +240,7 @@ This is a recommended structure, not a claim that all these files or implementat
 
 These limitations should be considered before interpreting the reported performance as evidence of clinical generalization.
 
-## Citation
 
-If you use or discuss this work, please cite the original paper. Add the final bibliographic information below once the publication details are confirmed.
-
-```bibtex
-@inproceedings{mia_brain_tumor_badt_dsf,
-  title     = {Benchmarking Deep Vision and Foundation Backbones with Biophysical Adaptive Texture Encoding for Brain Tumor Classification},
-  author    = {Add the complete author list},
-  booktitle = {Add conference or journal name},
-  year      = {Add publication year},
-  note      = {Add DOI when available}
-}
-```
 
 ## Acknowledgement
 
