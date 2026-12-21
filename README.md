@@ -206,20 +206,9 @@ brain-tumor-badt-dsf/
 │   └── default.yaml
 ├── data/
 │   └── README.md
-├── notebooks/
-│   ├── 01_data_preprocessing.ipynb
-│   ├── 02_backbone_benchmark.ipynb
-│   ├── 03_badt_dual_stream.ipynb
-│   └── 04_ablation_study.ipynb
-├── src/
-│   ├── preprocessing.py
-│   ├── dataset.py
-│   ├── backbones.py
-│   ├── badt.py
-│   ├── fusion.py
-│   ├── model.py
-│   ├── train.py
-│   └── evaluate.py
+├── code/
+│   ├── backbone/backbone
+│   ├── models
 ├── results/
 │   ├── benchmark/
 │   ├── ablation/
